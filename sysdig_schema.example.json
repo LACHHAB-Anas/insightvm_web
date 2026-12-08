@@ -1,0 +1,133 @@
+{
+  "rows": [
+    "data",
+    "items",
+    "results",
+    "data.items",
+    "data.results"
+  ],
+  "cursor": [
+    "nextCursor",
+    "page.nextCursor",
+    "pagination.nextCursor",
+    "page.next",
+    "pagination.next",
+    "next"
+  ],
+  "next_link": [
+    "links.next",
+    "_links.next.href",
+    "nextLink"
+  ],
+  "total": [
+    "total",
+    "totalCount",
+    "page.total",
+    "pagination.total",
+    "page.totalCount"
+  ],
+  "result_id": [
+    "resultId",
+    "scanResultId",
+    "result.id",
+    "id"
+  ],
+  "asset_id": [
+    "resourceId",
+    "assetId",
+    "resource.id",
+    "asset.id",
+    "runtimeResource.id",
+    "workload.id",
+    "host.id"
+  ],
+  "asset_type": [
+    "resourceType",
+    "assetType",
+    "resource.type",
+    "asset.type",
+    "runtimeResource.type",
+    "type"
+  ],
+  "assessed": [
+    "lastScanAt",
+    "lastScannedAt",
+    "scanTime",
+    "scannedAt",
+    "scanTimestamp",
+    "scanDate",
+    "scanResult.scannedAt",
+    "result.scannedAt"
+  ],
+  "findings": [
+    "vulnerabilities",
+    "data.vulnerabilities",
+    "result.vulnerabilities",
+    "data.result.vulnerabilities",
+    "findings"
+  ],
+  "detail_assessed": [
+    "scannedAt",
+    "scanTime",
+    "scanTimestamp",
+    "scanDate",
+    "data.scannedAt",
+    "result.scannedAt"
+  ],
+  "vuln_id": [
+    "cve",
+    "cveId",
+    "vulnerabilityId",
+    "vulnerability.id",
+    "vulnerability.name",
+    "name",
+    "id"
+  ],
+  "title": [
+    "title",
+    "description",
+    "vulnerability.title",
+    "vulnerability.description"
+  ],
+  "category": [
+    "categories",
+    "category",
+    "vulnerability.categories",
+    "vulnerability.category"
+  ],
+  "published": [
+    "publishedDate",
+    "publishDate",
+    "publishedAt",
+    "publicationDate",
+    "published",
+    "vulnerability.publishedDate",
+    "vulnerability.publishDate"
+  ],
+  "score": [
+    "cvssScore",
+    "cvss.score",
+    "cvssV3Score",
+    "cvssV3.score",
+    "vulnerability.cvssScore",
+    "vulnerability.cvss.score"
+  ],
+  "obsolete": [
+    "obsolete",
+    "isObsolete",
+    "vulnerability.obsolete"
+  ],
+  "finding_total": [
+    "totalVulnerabilities",
+    "vulnerabilityCount",
+    "data.totalVulnerabilities"
+  ],
+  "has_more": [
+    "hasMore",
+    "pagination.hasMore",
+    "page.hasMore"
+  ],
+  "page_size_param": "limit",
+  "cursor_param": "cursor",
+  "page_size": 100
+}
